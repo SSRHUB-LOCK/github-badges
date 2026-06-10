@@ -1,1 +1,3 @@
 # github-badges
+
+language={locale}
